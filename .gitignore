@@ -1,0 +1,29 @@
+# 1. 대용량 및 불필요한 파일들 (무조건 제외)
+*.onnx
+.vs/
+ipch/
+*.ipch
+*.pch
+*.db
+*.pdb
+
+# 2. 빌드 결과물 제외 (x64 폴더 전체 제외)
+x64/
+Release/
+
+# 3. Debug 폴더 설정
+# 폴더 자체를 제외하지 않고, 내부의 '불필요한 파일'들만 골라서 제외합니다.
+Debug/*.obj
+Debug/*.tlog
+Debug/*.lastbuildstate
+Debug/*.idb
+Debug/*.exe
+Debug/*.ilk
+Debug/*.res
+Debug/*.log
+
+# 4. 예외 처리 (Debug 폴더 내 사진과 텍스트는 포함)
+# 위에서 제외되지 않은 파일들 중 아래 파일들은 깃에 올라갑니다.
+!Debug/*.jpg
+!Debug/*.png
+!Debug/*.txt
